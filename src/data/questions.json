@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "question": "Quel animal est surnommé le roi de la jungle ?",
+    "options": [
+      "Le tigre",
+      "Le lion",
+      "L'éléphant",
+      "Le gorille"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Quel ingrédient ne trouve-t-on PAS sur une pizza Margherita traditionnelle ?",
+    "options": [
+      "La tomate",
+      "La mozzarella",
+      "L'ananas",
+      "Le basilic"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Quelle couleur obtient-on en mélangeant du bleu et du jaune en peinture ?",
+    "options": [
+      "Du violet",
+      "Du orange",
+      "Du vert",
+      "Du marron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 4,
+    "question": "Lequel de ces personnages est un Pokémon ?",
+    "options": [
+      "Pikachu",
+      "Sonic",
+      "Mario",
+      "Link"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Combien de vies un chat est-il censé avoir selon l'expression populaire ?",
+    "options": [
+      "Sept",
+      "Huit",
+      "Neuf",
+      "Dix"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "Quel objet utilise-t-on pour observer les étoiles de plus près ?",
+    "options": [
+      "Un microscope",
+      "Un télescope",
+      "Une boussole",
+      "Un thermomètre"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Quel sport se joue avec un ballon ovale ?",
+    "options": [
+      "Le football",
+      "Le rugby",
+      "Le basket-ball",
+      "Le volley-ball"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 8,
+    "question": "Quel est le plus grand océan de la planète ?",
+    "options": [
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Arctique",
+      "L'océan Pacifique"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "Quelle boisson contient naturellement de la caféine ?",
+    "options": [
+      "Le café",
+      "L'eau minérale",
+      "Le jus d'orange",
+      "Le lait"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 10,
+    "question": "Dans quel jeu annonce-t-on qu'il ne reste qu'une carte en criant son nom ?",
+    "options": [
+      "Le Uno",
+      "Le Monopoly",
+      "Les échecs",
+      "Le Puissance 4"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Quel instrument possède généralement six cordes ?",
+    "options": [
+      "Le violon",
+      "La guitare",
+      "La harpe",
+      "Le piano"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "Quel animal peut voler naturellement ?",
+    "options": [
+      "Le manchot",
+      "L'autruche",
+      "La chauve-souris",
+      "Le kiwi (oiseau)"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 13,
+    "question": "Quelle friandise est traditionnellement fabriquée à partir de cacao ?",
+    "options": [
+      "La réglisse",
+      "Le caramel",
+      "Le chocolat",
+      "La guimauve"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 14,
+    "question": "Quel accessoire associe-t-on classiquement à un magicien ?",
+    "options": [
+      "Une raquette",
+      "Une baguette magique",
+      "Un casque de moto",
+      "Un parapluie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "Quelle planète est surnommée la planète rouge ?",
+    "options": [
+      "Vénus",
+      "Mars",
+      "Jupiter",
+      "Saturne"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 16,
+    "question": "Quel jeu se déroule sur un damier de soixante-quatre cases ?",
+    "options": [
+      "Les échecs",
+      "Le Scrabble",
+      "Le Domino",
+      "Le Twister"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "Quel produit associe-t-on au petit-déjeuner français ?",
+    "options": [
+      "Le croissant",
+      "Le sushi",
+      "La pizza",
+      "Le hamburger"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 18,
+    "question": "Quel son un chien produit-il généralement ?",
+    "options": [
+      "Un meuglement",
+      "Un aboiement",
+      "Un bêlement",
+      "Un hennissement"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 19,
+    "question": "Quelle couleur n'apparaît PAS sur le drapeau français ?",
+    "options": [
+      "Le bleu",
+      "Le blanc",
+      "Le rouge",
+      "Le vert"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": 20,
+    "question": "Quel super-héros utilise un bouclier étoilé ?",
+    "options": [
+      "Iron Man",
+      "Thor",
+      "Captain America",
+      "Hulk"
+    ],
+    "correctIndex": 2
+  }
+]
